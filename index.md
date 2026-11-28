@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a Mechanical Engineering sophmore at Cornell Univestiy and I work in the Space Systems Design Studio designing technology  for space applications. I am currently looking for an internship to apply the experince I have obtained in my research lab in industry. 
